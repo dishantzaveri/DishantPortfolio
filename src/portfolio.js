@@ -25,7 +25,7 @@ const greeting = {
   username: "Dishant Zaveri",
   title: "Hi, Dishant here",
   subTitle: emoji(
-    "My name is Dishant Parag Zaveri. I am currently pursuing a Master's degree in Computer Science at Texas A&M University, with a 3.8/4.0 CGPA and an expected graduation date of May 2026. I hold a B.Tech in Computer Science with a CGPA of 9.5/10. I have professional experience in Python, Javascript, C++. I have a deep interest in AI, ML, NLP, Data Analysis and Software Development. I have won multiple national and international hackathons and published 8 research papers. I have internship experience of 2+ years."),
+    "My name is Dishant Parag Zaveri. I am currently pursuing a Master's degree in Computer Science at Texas A&M University, with a 3.9/4.0 CGPA and an expected graduation date of May 2026. I hold a B.Tech in Computer Science with a CGPA of 9.5/10. I have professional experience in Python, Javascript, C++. I have a deep interest in AI, ML, NLP, Data Analysis and Software Development. I have won multiple national and international hackathons and published 8 research papers. I have internship experience of 2+ years."),
   resumeLink:
     "https://drive.google.com/file/d/1k_4S7cAsv0syReMXOZIK7VOrJvZOBDzj/view?usp=sharing",
   cvLink:
@@ -144,11 +144,11 @@ const educationInfo = {
       logo: require("./assets/images/tamusymbol.png"),
       subHeader: "Master’s in Computer Science ",
       duration: "Aug 2024 – May 2026",
-      desc: "CGPA - 3.8/4.0",
+      desc: "CGPA - 3.9/4.0",
       descBullets: [
-        "Relevant Coursework- Operating Systems, Analysis of Algorithms, Machine Learning, Natural Language Processing, Information Storage and Retrieval, Network Security ",
+        "Relevant Coursework- Operating Systems, Analysis of Algorithms, Machine Learning, Natural Language Processing, Information Storage and Retrieval, Network Security, GenAI, Data Science, CV and Robot Perception ",
         "Researcher at Texas A&M University under Dr. Yang Shen and Dr. Kuan-Hao Huang",
-        "Grader for CSCE 313 Introduction to Computer Systems"
+        "TA and Grader for CSCE 313 Introduction to Computer Systems for all 4 semesters of my Master's degree.",
       ]
     },
     {

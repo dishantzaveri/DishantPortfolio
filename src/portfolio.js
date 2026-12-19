@@ -209,6 +209,17 @@ const techStack = {
 const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
   experience: [
+            {
+          role: "Software Engineer",
+          company: "Jefferies LLC",
+          companylogo: require("./assets/images/jefferies.jpeg"),
+          date: "July 2026 - Present",
+          descBullets: [
+            "Improved service performance by 40% by developing scalable Java and Python applications, applying object-oriented design, optimizing API architecture, and integrating SQL databases.",
+            "Enhanced software reliability by 9% through unit testing, debugging, code reviews, and automated test suites.",
+            "Pioneered AI-assisted workflows using LLM coding assistants and agentic tools, improving delivery efficiency by 30%."
+          ]
+        },
         {
       role: "Teaching Assistant and Graduate Researcher",
       company: "Texas A&M University",
